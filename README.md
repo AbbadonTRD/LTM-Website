@@ -1,40 +1,35 @@
-# 🌟 LTM Website - Next.js Project 🌟
+<a href="https://more-usability-200568.framer.app/"><img src=".github/assets/banner.webp" alt="The lt&m website, rebuild planned" width="100%"></a>
 
-🚀 A modern, responsive website for LTM built with Next.js, featuring fast performance, interactive UI, and SEO optimization.
+<p align="center">
+  <a href="https://more-usability-200568.framer.app/"><b>Current design</b></a> &nbsp;·&nbsp;
+  <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
+  <a href="#status">Status</a>
+</p>
 
-## 📚 Table of Contents
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-- [Screenshots](#screenshots)
-- [Contributing](#contributing)
-- [License](#license)
+<br>
 
-## 🌈 Features
-- **Blazing Fast Performance** 🚀: Leveraging Next.js's server-side rendering and static site generation for lightning-quick load times.
-- **Responsive Design** 📱: Seamlessly adapts to all screen sizes, from mobile to desktop.
-- **Interactive UI** 🎨: Smooth animations and transitions powered by Framer Motion.
-- **Dark Mode** 🌑: Effortless switching between light and dark themes for user comfort.
-- **SEO Optimized** 📈: Built-in SEO best practices to boost your online presence.
-- **Easy Content Management** 📝: Simple updates through markdown files or a headless CMS.
+This is the home of the website for lt&m and its software Starnite. The current design lives in Framer. The plan is to rebuild it here as a site I host myself on GitHub Pages, with no page builder in between.
 
-## 🛠️ Tech Stack
-- **Next.js 15** 🚀: The latest version of the React framework for production.
-- **React** 🌐: For building dynamic and interactive user interface components.
-- **Tailwind CSS** 💻: Utility-first CSS framework for rapid UI development.
-- **TypeScript** 🔒: For type-safe code and enhanced developer experience.
-- **AcernityUI** 🎨: For The best UI Possible
-- **Netlify** 🚀: For seamless deployment and hosting.
+<br>
 
-## 🚀 Getting Started
-1. Clone the repository.
-2. Install dependencies: `npm install`.
-3. Run the development server: `npm run dev`.
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+## Screenshots
 
-## 📸 Screenshots
-![image](https://github.com/user-attachments/assets/feb2b02c-e14c-48e4-9f85-af07caf5f6fd)
+The design the rebuild starts from:
 
+<img src=".github/assets/screens.webp" alt="The current lt&m and Starnite landing page on a desktop browser and on a phone" width="100%">
 
+<br>
 
-Built with ❤️ by Don T. for LTM
+## Status
+
+| Step | State |
+| --- | --- |
+| Design in Framer | Done |
+| Self-hosted rebuild | Planned |
+| Hosting | GitHub Pages, with the domain pointed from Hostinger |
+
+The `project` folder still holds the first attempt, an older Next.js site. It will be replaced by the rebuild.
+
+<br>
+
+<sub>Designed and built by <a href="https://github.com/AbbadonTRD">Tiago Cevallos</a> at lt&m in Switzerland.</sub>
