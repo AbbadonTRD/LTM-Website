@@ -23,4 +23,4 @@ execSync('npm run lint', { stdio: 'inherit' });
 console.log('Building project...');
 execSync('npm run build', { stdio: 'inherit' });
 
-console.log('✅ Build validation complete');
+console.log('Build validation complete');

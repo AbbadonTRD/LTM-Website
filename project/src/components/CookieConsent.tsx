@@ -64,7 +64,7 @@ const CookieConsent = () => {
 
             <div className="max-w-3xl">
               <h3 className="text-xl font-bold mb-4">
-                🍪 Ihre Privatsphäre ist uns wichtig
+                Ihre Privatsphäre ist uns wichtig
               </h3>
               
               <p className="text-gray-300 mb-4">
